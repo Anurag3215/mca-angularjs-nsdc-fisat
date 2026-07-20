@@ -3,118 +3,202 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to Angular</title>
+    <title>Angular Learning</title>
 
     <style>
         *{
             margin:0;
             padding:0;
             box-sizing:border-box;
-            font-family:Arial, Helvetica, sans-serif;
+            font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
         }
 
         body{
-            background:linear-gradient(135deg,#6a11cb,#2575fc);
+            background:#f4f7fb;
+            color:#333;
+        }
+
+        header{
+            background:#dd0031;
             color:white;
-            text-align:center;
+            padding:20px 80px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
         }
 
-        .container{
-            width:80%;
-            margin:auto;
-            padding:40px;
+        .logo{
+            font-size:28px;
+            font-weight:bold;
         }
 
-        h1{
-            font-size:50px;
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:25px;
+            font-size:16px;
+        }
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:80px;
+            min-height:80vh;
+        }
+
+        .content{
+            width:55%;
+        }
+
+        .content h1{
+            font-size:55px;
             margin-bottom:20px;
+            color:#222;
         }
 
-        p{
-            font-size:20px;
-            margin-bottom:20px;
+        .content p{
+            font-size:18px;
+            line-height:1.7;
+            color:#555;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            background:#dd0031;
+            color:white;
+            border:none;
+            padding:15px 35px;
+            border-radius:8px;
+            font-size:17px;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#b80029;
+        }
+
+        .image img{
+            width:420px;
+        }
+
+        .features{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            padding:60px 80px;
+            background:white;
         }
 
         .card{
+            width:280px;
             background:white;
-            color:#333;
-            padding:25px;
-            border-radius:15px;
-            margin:30px auto;
-            width:60%;
-            box-shadow:0 8px 20px rgba(0,0,0,0.3);
+            padding:30px;
+            border-radius:12px;
+            text-align:center;
+            box-shadow:0 8px 20px rgba(0,0,0,.08);
+            transition:.3s;
         }
 
-        ul{
-            list-style:none;
-            margin-top:15px;
+        .card:hover{
+            transform:translateY(-8px);
         }
 
-        li{
-            padding:10px;
-            font-size:18px;
+        .card h3{
+            color:#dd0031;
+            margin-bottom:15px;
         }
 
-        button{
-            padding:12px 25px;
-            border:none;
-            border-radius:25px;
-            background:#ff9800;
-            color:white;
-            font-size:18px;
-            cursor:pointer;
-            margin-top:20px;
-        }
-
-        button:hover{
-            background:#e68900;
+        .card p{
+            color:#666;
+            line-height:1.6;
         }
 
         footer{
-            margin-top:50px;
+            background:#1f2937;
+            color:white;
+            text-align:center;
             padding:20px;
-            background:rgba(0,0,0,0.2);
         }
     </style>
+
 </head>
 
 <body>
 
-    <div class="container">
+<header>
 
-        <h1>🚀 Welcome to Angular Learning</h1>
+    <div class="logo">
+        Angular Learning
+    </div>
 
-        <p>Today is the perfect day to start building amazing web applications!</p>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Tutorials</a>
+        <a href="#">Projects</a>
+        <a href="#">About</a>
+    </nav>
 
-        <div class="card">
-            <h2>What You'll Learn</h2>
+</header>
 
-            <ul>
-                <li>✅ Components</li>
-                <li>✅ Data Binding</li>
-                <li>✅ Directives</li>
-                <li>✅ Services</li>
-                <li>✅ Routing</li>
-                <li>✅ Forms</li>
-            </ul>
+<section class="hero">
 
-            <button onclick="showMessage()">
-                Start Learning
-            </button>
-        </div>
+    <div class="content">
 
-        <footer>
-            <h3>Happy Coding 💻</h3>
-            <p>Practice every day and build awesome Angular projects!</p>
-        </footer>
+        <h1>Build Modern Web Applications with Angular</h1>
+
+        <p>
+            Learn Angular from the ground up and create fast,
+            scalable, and professional web applications using
+            components, services, routing, forms, and powerful
+            TypeScript features.
+        </p>
+
+        <button class="btn" onclick="welcome()">
+            Start Learning
+        </button>
 
     </div>
 
-    <script>
-        function showMessage(){
-            alert("🎉 Welcome to Angular! Let's build something amazing.");
-        }
-    </script>
+    <div class="image">
+        <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Angular Logo">
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h3>Components</h3>
+        <p>Create reusable UI elements that make your applications clean and maintainable.</p>
+    </div>
+
+    <div class="card">
+        <h3>Routing</h3>
+        <p>Navigate between multiple pages with Angular Router efficiently.</p>
+    </div>
+
+    <div class="card">
+        <h3>Data Binding</h3>
+        <p>Synchronize your data with the user interface using Angular's powerful binding system.</p>
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Angular Learning | Practice • Build • Grow</p>
+
+</footer>
+
+<script>
+
+function welcome(){
+    alert("Welcome! Your Angular learning journey begins here.");
+}
+
+</script>
 
 </body>
 </html>
